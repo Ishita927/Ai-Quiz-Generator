@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AI Quiz Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🧠 AI Quiz Generator</h1>
+    <p class="subtitle">Upload an image and let AI Quiz Generator generate a quiz for you</p>
+
+    <div class="card upload-card">
+      <label class="file-label">
+        <input type="file" id="imageInput" accept="image/*" />
+        <span>Select an image</span>
+      </label>
+
+      <div id="preview" class="preview-box"></div>
+
+      <div class="actions">
+        <button id="generateBtn" class="primary-btn">Generate Quiz</button>
+      </div>
+    </div>
+
+    <div id="loading" class="loading hidden">
+      <div class="spinner"></div>
+      <p>Generating quiz... this can take a few seconds</p>
+    </div>
+
+    <div id="error" class="error-box hidden"></div>
+
+    <div id="result" class="result-container"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
